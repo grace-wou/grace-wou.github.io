@@ -309,7 +309,7 @@ footer {
 .design-challenge {
   text-align: center;
   max-width: 720px;
-  margin: 80px auto;
+  mmargin: 24px auto 80px; 
 }
 
 .design-challenge h2 {
@@ -496,7 +496,7 @@ footer {
 
 .project-hero {
   max-width: 600px;
-  margin: 0 auto 60px;
+  margin: 0 auto 24px;
 }
 
 .project-hero img {
