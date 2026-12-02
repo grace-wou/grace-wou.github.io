@@ -505,6 +505,7 @@ footer {
   display: block;
   border-radius: 8px;
   border: 1px solid rgba(255, 255, 255, 0.2);
+  clip-path: inset(0 1.5% 0 1.5%);
 }
 
 .project-hero figcaption {
