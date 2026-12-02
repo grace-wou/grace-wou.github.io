@@ -308,8 +308,14 @@ footer {
 
 .design-challenge {
   text-align: center;
+  width: 100%;
   max-width: 720px;
-  mmargin: 80px auto; 
+  margin-top: 24px;
+  margin-bottom: 80px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 .design-challenge h2 {
