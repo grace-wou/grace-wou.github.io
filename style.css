@@ -513,3 +513,7 @@ footer {
   margin-top: 8px;
   text-align: center;
 }
+
+*, *::before, *::after {
+  font-weight: normal !important;
+}
