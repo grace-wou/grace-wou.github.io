@@ -538,3 +538,47 @@ footer {
   max-height: 80vh; /* keeps vertical phone videos from getting huge */
   margin: 0 auto;
 }
+
+/* ---------- Phone fixes ---------- */
+@media (max-width: 600px) {
+  /* Stack photo and text instead of side by side */
+  .home-section {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-left,
+  .home-left {
+    width: 100%;
+  }
+
+  .hero-photo {
+    width: 220px;
+    height: 220px;
+  }
+
+  /* Stack project image above its description */
+  .project-row {
+    flex-direction: column;
+  }
+
+  .project-image {
+    flex: none;
+    width: 100%;
+  }
+
+  /* Keep the subtitle from riding up over your name */
+  .hero-subtitle {
+    margin-top: -16px;
+  }
+
+  /* Keep text off the screen edges */
+  .design-challenge,
+  .key-skills,
+  .project-section,
+  .contributions {
+    padding-left: 16px;
+    padding-right: 16px;
+    box-sizing: border-box;
+  }
+}
