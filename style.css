@@ -120,7 +120,7 @@ body.fade-out {
   display: flex;
   gap: 32px;
   flex-wrap: wrap;
-  margin: 8px 0 24px;
+  margin: 4px 0 24px;
 }
 
 .hero-nav a {
