@@ -47,7 +47,7 @@ body.fade-out {
   align-items: center;
   justify-content: space-between;
   gap: 40px;
-  min-height: 80vh;
+  min-height: 65vh;
   padding: 20px 80px;
   box-sizing: border-box;
 }
