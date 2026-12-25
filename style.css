@@ -582,3 +582,19 @@ footer {
     box-sizing: border-box;
   }
 }
+
+/* ---------- Linkage layout ---------- */
+.image-grid.linkage-layout {
+  grid-template-columns: 1fr 2fr;   /* model left, positions right */
+  align-items: center;
+}
+
+.image-grid.linkage-positions {
+  grid-template-columns: 1fr 1fr;   /* 2 on top, 2 on bottom */
+}
+
+@media (max-width: 800px) {
+  .image-grid.linkage-layout {
+    grid-template-columns: 1fr;     /* stack on iPhone */
+  }
+}
